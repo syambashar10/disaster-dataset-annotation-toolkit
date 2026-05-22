@@ -1,0 +1,17 @@
+{
+  "image_id": "socal-fire_00001338_post_disaster",
+  "source_annotation": "socal-fire_00001338_post_disaster.json",
+  "metadata": {
+    "disaster": "socal-fire",
+    "disaster_type": "fire",
+    "capture_date": "2018-11-14T18:42:58.000Z",
+    "width": 1024,
+    "height": 1024
+  },
+  "objects": [],
+  "conversion_summary": {
+    "total_original_objects": 0,
+    "converted_objects": 0,
+    "skipped_objects": 0
+  }
+}

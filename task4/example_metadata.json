@@ -1,0 +1,71 @@
+{
+  "dataset_id": "xbd",
+  "dataset_name": "xView2 / xBD Disaster Damage Dataset",
+  "source": "https://xview2.org/dataset",
+  "version": "downloaded_subset",
+  "description": "Satellite imagery dataset for building localization and disaster damage assessment.",
+  "loader_name": "XBDLoader",
+  "data_type": "satellite imagery",
+  "image_format": ".png",
+  "annotation_format": "WKT polygons stored in JSON",
+  "target_format": ".png",
+  "coordinate_system": {
+    "xy": "image pixel coordinates used for visualization and model preparation",
+    "lng_lat": "geographic longitude and latitude coordinates used for GIS-based analysis"
+  },
+  "splits": {
+    "train": {
+      "images_folder": "train/images",
+      "annotations_folder": "train/labels",
+      "targets_folder": "train/targets"
+    }
+  },
+  "classes": [
+    "building"
+  ],
+  "damage_classes": [
+    "no-damage",
+    "minor-damage",
+    "major-damage",
+    "destroyed",
+    "un-classified"
+  ],
+  "common_data_layer": {
+    "sample_fields": [
+      "dataset_id",
+      "sample_id",
+      "image_path",
+      "time_stage",
+      "disaster_type",
+      "annotations",
+      "metadata"
+    ],
+    "annotation_fields": [
+      "object_id",
+      "class",
+      "damage_class",
+      "geometry",
+      "bbox"
+    ],
+    "supported_geometry_types": [
+      "polygon",
+      "bbox",
+      "mask",
+      "geo_polygon"
+    ]
+  },
+  "processing_status": {
+    "inspected": true,
+    "loader_required": true,
+    "converted_outputs_optional": true,
+    "visualizations_created": true
+  },
+  "notes": [
+    "The raw dataset should remain unchanged.",
+    "The dataset-specific loader should map the original xBD format into the common data layer.",
+    "Converted outputs may be saved optionally under processed/common_data_layer for reuse.",
+    "The final selected annotation representation can be decided after further discussion."
+  ]
+}
+
+

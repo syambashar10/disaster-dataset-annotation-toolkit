@@ -1,0 +1,25 @@
+{
+  "dataset_summary": {
+    "annotation_files": 5598,
+    "read_errors": 0,
+    "total_annotations": 325574,
+    "non_empty_annotation_files": 4566,
+    "empty_annotation_files": 1032,
+    "min_annotations_per_image": 0,
+    "max_annotations_per_image": 1843,
+    "average_annotations_per_image": 58.16,
+    "average_annotations_per_non_empty_image": 71.3
+  },
+  "class_distribution": {
+    "building": 325574
+  },
+  "damage_class_distribution": {
+    "no-damage": 117426,
+    "no_damage_label": 162787,
+    "minor-damage": 14980,
+    "destroyed": 13227,
+    "major-damage": 14161,
+    "un-classified": 2993
+  },
+  "read_errors": []
+}
